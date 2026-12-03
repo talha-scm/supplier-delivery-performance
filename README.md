@@ -19,6 +19,9 @@ While learning merchandising and procurement work in garment manufacturing, I no
 - **Dashboard:** Shows key counts and totals, order status counts, a breakdown by item category, and two basic charts.
 - **Bookings Data:** Main table of 600 booking lines with formulas for balance quantity, fulfilment percentage, late days, and status.
 - **Supplier Performance:** Summarises bookings, quantities, fulfilment, completed/late/overdue counts, and on time percentage for each supplier.
+<img width="882" height="480" alt="image" src="https://github.com/user-attachments/assets/7acdbf1c-4a37-44f6-aa9c-f6ad883d8504" />
+
+## Workbook Preview
 
 ## Tools Used
 
