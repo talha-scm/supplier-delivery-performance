@@ -1,56 +1,37 @@
-# supplier-delivery-performance
-Supplier Delivery Performance & Procurement Analytics
+# Supplier Delivery Performance and Procurement Analytics
 
-**About the project**
+This is an Excel workbook I built to track garment trims and accessories bookings, delivery dates, ordered vs received quantities, and supplier follow up.
+## Why I Built This
 
-This is a small Excel based project I’m working on to understand supplier delivery performance and procurement tracking in garment manufacturing.
+While learning merchandising and procurement work in garment manufacturing, I noticed how hard it can be to keep track of bookings, expected delivery dates, pending quantities, and approvals across multiple styles and suppliers. I wanted one practical sheet where everything sits together and updates automatically with simple formulas.
 
-I came to understand this area while learning about merchandising and procurement operations. I wanted to explore how booking information, supplier delivery commitments and received quantities could be tracked in one place and easily instead of having to check different records separately.
+## What the Workbook Covers
 
-**What I’m trying to solve**
+- Tracking supplier bookings by buyer, MPO, style, color, and item type.
+-  Comparing ordered quantity against received quantity and checking remaining balance.
+- Spotting open and overdue bookings when deliveries are still pending
+- Checking on time vs late deliveries where delivery dates are available
+- Reviewing how each supplier is performing overall
+- Keeping realistic delivery windows in mind for items like cartons, sewing thread, labels, and packaging
+  
+## Sheets Inside the File
 
-In garment manufacturing, several materials need to be sourced from different suppliers for multiple styles and orders.
+- **Dashboard:** Shows key counts and totals, order status counts, a breakdown by item category, and two basic charts.
+- **Bookings_Data:** Main table of 600 booking lines with formulas for balance quantity, fulfilment percentage, late days, and status.
+- **Supplier_Performance:** Summarises bookings, quantities, fulfilment, completed/late/overdue counts, and on time percentage for each supplier.
+- **Notes_Audit:** Short notes explaining date spacing, status meanings, approval labels, and cleaned supplier names.
 
-Keeping track of all the bookings, delivery dates and outstanding quantities can become difficult, particularly when there are many suppliers involved.
+## Tools Used
 
-I wanted to build a simple way to:
+- Microsoft Excel
+- Basic Excel formulas (`IF`, `MAX`, `SUMIF`, `COUNTIF`, `COUNTIFS`)
 
-* Track supplier bookings and delivery commitments.
-* Compare ordered and received quantities.
-* Identify incomplete and overdue deliveries.
-* Calculate supplier delivery performance.
-* Compare lead times for new and repeat developments.
-* Understand which bookings may need follow-up.
+## Note on the Data
 
-**A few things I’m exploring**
+The sheet combines 527 rows from a trims follow up tracker with 73 practice rows added to test schedule, approval, and delivery status logic. No confidential company data is shared here.
 
-One thing I found interesting is that not every procurement order follows the same timeline.
+## Next Steps
 
-For example, a new carton development may require sampling, development and approval, whereas a repeat order may follow an already established process.
-
-I’m trying to account for these differences when looking at expected lead times.
-
-**Tools used**
-
-* Microsoft Excel
-* Excel formulas
-* Data validation and basic data analysis
-
-**Current status**
-
-This is a work in progress. I’m starting with the tracking logic and basic calculations before moving towards a more useful dashboard.
-
-I also want to explore how the same information could eventually be analysed using SQL and Power BI.
-
-**Data note**
-
-The dataset used in the public version of this project is synthetic and is intended for learning and demonstration purposes. It does not represent actual company transactions.
-
-**Future improvements**
-
-* Improve data validation.
-* Add more procurement performance indicators.
-* Develop an interactive Excel dashboard.
-* Explore supplier performance analysis using SQL.
-* Recreate the dashboard in Power BI.
-A project based on excel which explores supplier delivery performance and procurement tracking in garment manufacturing.
+- Clean up a few more edge cases in dates and quantities
+- Add simpler views for quick daily supplier follow up
+- Try building a similar view in SQL or Power BI later on
