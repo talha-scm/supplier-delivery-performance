@@ -7,7 +7,7 @@ While learning merchandising and procurement work in garment manufacturing, I no
 
 ## What the Workbook Covers
 
-- Tracking supplier bookings by buyer, MPO, style, color, and item type.
+- Tracking supplier bookings by buyer, MPO (Material Purchase Order),style, color, and item type.
 -  Comparing ordered quantity against received quantity and checking remaining balance.
 - Spotting open and overdue bookings when deliveries are still pending
 - Checking on time vs late deliveries where delivery dates are available
@@ -17,9 +17,8 @@ While learning merchandising and procurement work in garment manufacturing, I no
 ## Sheets Inside the File
 
 - **Dashboard:** Shows key counts and totals, order status counts, a breakdown by item category, and two basic charts.
-- **Bookings_Data:** Main table of 600 booking lines with formulas for balance quantity, fulfilment percentage, late days, and status.
-- **Supplier_Performance:** Summarises bookings, quantities, fulfilment, completed/late/overdue counts, and on time percentage for each supplier.
-- **Notes_Audit:** Short notes explaining date spacing, status meanings, approval labels, and cleaned supplier names.
+- **Bookings Data:** Main table of 600 booking lines with formulas for balance quantity, fulfilment percentage, late days, and status.
+- **Supplier Performance:** Summarises bookings, quantities, fulfilment, completed/late/overdue counts, and on time percentage for each supplier.
 
 ## Tools Used
 
